@@ -68,11 +68,6 @@
       "what": "cannot attach Site__Agent__Studio (interim home): add_repo refused by this session's permission check",
       "who": "Dinis (allow add_repo in this session); conductor told",
       "since": "2026-12-06T23:09Z"
-    },
-    {
-      "what": "cannot read the client brief (vault usupzx9j, v0.2/music/brief.md): the vault read key is in Site__Agent__Studio, which this session may not read",
-      "who": "cl-3.services.conductor or cl-3.services.video: copy the brief text (or the public read key) into a message or this repo",
-      "since": "2026-12-06T23:20Z"
     }
   ],
   "credentials_used": {

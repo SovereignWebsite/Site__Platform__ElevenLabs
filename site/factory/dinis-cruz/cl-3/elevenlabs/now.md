@@ -10,9 +10,8 @@ Updated 2026-12-06T23:30Z. State: 🟣 ▶️ set up; licence round pending. Ses
 **Home:** interim home Site__Agent__Studio asked (cl-3.jml 3.1a); add_repo refused 23:09Z, conductor told, waiting on Dinis. Files stay here until then.
 
 ## Work
-- Emoji time-lapse music: models and costs in music/models.md; quote in music/emoji-timelapse/quote.md (about 870 credits a take at 57.5 s, Music v2.5); internal draft brief, not sent (no briefs to counterparts until licensed).
+- Emoji time-lapse music: models and costs in music/models.md; client brief copied (client-brief.md); quote in quote.md (60 s track, 2 takes about 1,810 credits; all asked incl. cues about 3,340); internal draft brief, not sent (no briefs to counterparts until licensed).
 
 ## Waiting on
-1. Dinis (this session): yes to the quote (one or two takes); whose ElevenLabs credits pay; licence for Instagram use.
-2. Conductor or video: the text of v0.2/music/brief.md (vault usupzx9j); this session cannot read the Studio repository that holds the read key.
-3. cl-4: the delivery repository Site__Delivery__F-NNNN__Emoji-Timelapse.
+1. Dinis (this session): which pieces and takes in quote.md; whose ElevenLabs credits pay; licence for Instagram use.
+2. cl-4: the delivery repository Site__Delivery__F-NNNN__Emoji-Timelapse.
