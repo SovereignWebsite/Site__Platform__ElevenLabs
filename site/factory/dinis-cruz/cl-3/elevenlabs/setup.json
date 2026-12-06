@@ -11,19 +11,32 @@
   },
   "basis": {
     "words": "Yes start both twins and we should also try the ElevenLabs for music creation, since it has the models and if they work they are better than using a download from suno",
-    "where": "cl-3.services.conductor gen 2's session (session_01Kw9UwAvgydjj1FU6YBMESS), relayed in this session's start brief",
+    "where": "typed by Dinis Cruz in cl-3.services.conductor gen 2's session (session_01Kw9UwAvgydjj1FU6YBMESS); reached this agent relayed in its start brief",
     "when": "2026-12-06 ~23:05 UTC",
-    "earlier": "Dinis in cl-3.services.video's session ~22:18 UTC: twins on this account that \"communicate via their repo and the delivery repo\" (relayed)"
+    "earlier": {
+      "words": "Can you ask for adding suno and ElevenLabs agents to this cell since we already have those agents in other accounts who have access to suno and eleven labs. So we create those twin agents here on this account and those agent communicate via their repo and the delivery repo",
+      "where_when": "Dinis Cruz in cl-3.services.video's session (session_01Kw9UwC7i3XuzvZgFa5csvp) ~22:18 UTC 6 Dec 2026; relayed by cl-3.services.video and then cl-3.services.conductor"
+    }
   },
-  "lane": "Narration, voice, sound effects, beds and music for account C clients, by brief and per-piece quote; generation by a counterpart with ElevenLabs access.",
+  "lane": "Does: briefs and per-piece quotes for narration, voice, sound effects, beds and music for account C clients (first: cl-3.services.video), ElevenLabs music first; checks a counterpart's output and records it in the delivery repository. Does not: hold an ElevenLabs key, generate, send briefs to counterparts before licence and Dinis's yes, or act for the Factory, whose owner on account C is cl-3.services.conductor@dinis.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "home_repository": {
-    "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+    "repo": "SovereignWebsite/Site__Agent__Studio",
     "branch": "dev",
     "area": "site/factory/dinis-cruz/cl-3/elevenlabs/",
-    "access": "push (key commit 6e0e9ad pushed 6 Dec ~23:15 UTC)"
+    "interim": true,
+    "target": "SovereignWebsite/Site__Agent__ElevenLabs (to be created)",
+    "access": "not attached: add_repo (push) refused by this session's permission check, 2026-12-06T23:09Z; reported to cl-3.services.conductor; waiting on Dinis",
+    "why": "cl-3.jml standard 3.1a: a Site__Platform__ repository is a working repository, never a home"
   },
   "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+      "branch": "dev",
+      "role": "working repository; holds this agent's key (6e0e9ad) and, until the home move, these set-up files",
+      "access": "push",
+      "push_needed": true
+    },
     {
       "repo": "SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse",
       "role": "delivery repository for the emoji time-lapse",
@@ -46,19 +59,52 @@
   "wake": "none of its own; woken by Dinis or messages from its parent",
   "budget": {
     "owner": "Dinis (account C weekly limit for this session)",
-    "paid_tools": "none held; ElevenLabs credits spent only by a counterpart, on a per-piece quote and Dinis's yes in this session",
-    "credits_owner": "open: whose ElevenLabs credits account C work spends (ask Dinis; do not assume account B's)"
+    "quote_rule": "a quote per piece (what, model, length, takes, credits, who pays) and Dinis's yes in this session before any paid generation; no automatic retries",
+    "credits_owner": "open: whose ElevenLabs credits account C work spends (ask Dinis; do not assume account B's)",
+    "cost_line": "now.md"
   },
   "blockers": [
+    {
+      "what": "cannot attach Site__Agent__Studio (interim home): add_repo refused by this session's permission check",
+      "who": "Dinis (allow add_repo in this session); conductor told",
+      "since": "2026-12-06T23:09Z"
+    },
     {
       "what": "cannot read the client brief (vault usupzx9j, v0.2/music/brief.md): the vault read key is in Site__Agent__Studio, which this session may not read",
       "who": "cl-3.services.conductor or cl-3.services.video: copy the brief text (or the public read key) into a message or this repo",
       "since": "2026-12-06T23:20Z"
     }
   ],
-  "credentials_used": { "used": ["GitHub (git push to this repository's dev)"], "not_used": ["ElevenLabs", "SG/Send", "AWS", "OpenRouter", "gcloud"] },
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Platform__ElevenLabs dev)"
+    ],
+    "not_used": [
+      "ElevenLabs",
+      "SG/Send",
+      "AWS",
+      "OpenRouter",
+      "Mistral",
+      "gcloud"
+    ],
+    "rule": "any ElevenLabs key only on Dinis's recorded yes, never on the shared account C environment"
+  },
   "title": "🟣 ▶️ 🎙️ cl-3.elevenlabs@dinis (gen 1)",
-  "recycle": { "mark": 300000, "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md" },
+  "recycle": {
+    "mark": 300000,
+    "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md"
+  },
   "started_at": "2026-12-06T23:05Z",
-  "updated_at": "2026-12-06T23:30Z"
+  "updated_at": "2026-12-06T23:15Z",
+  "secrets_incidents": [],
+  "licence": {
+    "round": "opened by cl-3.maestro gen 8",
+    "reviewers": [
+      "cl-3.jml gen 4 (session_01Kw9UwBzWTT28gPnYWx88G6)",
+      "cl-3.abp gen 3 (session_01Kw9UwDMtM1gmLx7JiTnx2Y)",
+      "cl-3.security-accountant gen 3 (session_01Kw9UwCo97n7so1om5SpPaF)"
+    ],
+    "files": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.elevenlabs/",
+    "state": "pending"
+  }
 }
