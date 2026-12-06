@@ -23,5 +23,5 @@ Client's order of use if only part is chosen (cl-3.services.video, 23:10 UTC): t
 
 ## Open for Dinis
 1. Which: A with 2 takes, A with 3, and the cues B1 to B4 or not?
-2. Whose ElevenLabs credits pay for account C work: account B's plan (elevenlabs.b), or other? Not assumed.
+2. Who pays. Relayed, not yet said here: Dinis in cl-3.suno's session ~23:40 UTC, the service is "paid by the accounts that we have ... as soon as you hit an account that has [it] wired up, they can do it" (via cl-3.services.conductor, 23:44 UTC). Read so: the wired account that takes the job (elevenlabs.b's) pays. To be confirmed in this session with the yes to the pieces.
 3. Rights: the client brief says commercial rights must come from a paid plan. site/spend/ records the account as Creator plan, for individual use (Music Terms, Exhibit A), and your 29 Nov words that the output is personal, not commercial. Is an Instagram post of this film within that, or does it need counsel first?
