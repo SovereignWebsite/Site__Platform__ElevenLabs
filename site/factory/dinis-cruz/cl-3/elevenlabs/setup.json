@@ -33,21 +33,42 @@
     {
       "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
       "branch": "dev",
-      "role": "working repository; holds this agent's key (6e0e9ad) and, until the home move, these set-up files",
+      "role": "working repository; holds this agent's key (6e0e9ad) and, until the home move, its set-up files; counterpart elevenlabs.b's home",
       "access": "push",
-      "push_needed": true
+      "push_needed": true,
+      "checked": "2026-12-06T23:15Z (pushes 6e0e9ad to 7e6ac45)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Studio",
+      "branch": "dev",
+      "role": "interim home; client's vaults.json (read key for vault usupzx9j)",
+      "access": "none: add_repo refused by this session's permission check",
+      "push_needed": true,
+      "checked": "2026-12-06T23:09Z"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "branch": "dev",
+      "role": "parent's plan (plans/cl-3.suno-and-elevenlabs.md)",
+      "access": "none attached: add_repo refused; plan read once from a public shallow clone",
+      "push_needed": false,
+      "checked": "2026-12-06T23:18Z"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "licence reviews for this agent",
+      "access": "read of public raw files (abp.json at ddb483a)",
+      "push_needed": false,
+      "checked": "2026-12-06T23:12Z"
     },
     {
       "repo": "SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse",
+      "branch": "dev",
       "role": "delivery repository for the emoji time-lapse",
-      "status": "not yet created (cl-4)",
-      "push_needed": true
-    },
-    {
-      "repo": "SovereignWebsite/Site__Agent__Conductor and Site__Agent__Studio",
-      "role": "parent's plan; client's vaults.json (read key for vault usupzx9j)",
-      "access": "not attached: add_repo and a clone of Site__Agent__Studio refused by this session's permission check (23:20 UTC). The conductor plan was read from a public shallow clone before that.",
-      "push_needed": false
+      "access": "not yet created (cl-4)",
+      "push_needed": true,
+      "checked": "2026-12-06T23:05Z"
     }
   ],
   "key": {
@@ -86,8 +107,10 @@
   },
   "title": "🟣 ▶️ 🎙️ cl-3.elevenlabs@dinis (gen 1)",
   "recycle": {
-    "mark": 300000,
-    "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md"
+    "mark": 250000,
+    "recycle_by": 300000,
+    "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md",
+    "successor_started_by": "cl-3.services.conductor@dinis"
   },
   "started_at": "2026-12-06T23:05Z",
   "updated_at": "2026-12-06T23:15Z",

@@ -7,7 +7,7 @@ Updated 2026-12-06T23:30Z. State: 🟣 ▶️ set up; licence round pending. Ses
 
 **Cost (get_session, 2026-12-06T23:09Z):** context_usage used_tokens reads 0 and no cost figure is returned; no figure to record yet.
 
-**Licence round:** cl-3.abp pass, no conditions (Site__Agent__Maestro ddb483a); cl-3.jml and cl-3.security-accountant pending.
+**Licence round:** cl-3.abp pass (ddb483a); cl-3.jml conditions (cb6939c): J2, J3 met in this commit, J1 (home move) blocked on add_repo; cl-3.security-accountant pending.
 
 **Home:** interim home Site__Agent__Studio asked (cl-3.jml 3.1a); add_repo refused 23:09Z, conductor told, waiting on Dinis. Files stay here until then.
 
