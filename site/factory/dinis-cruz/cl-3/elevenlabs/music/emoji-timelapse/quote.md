@@ -19,6 +19,8 @@ Cue lengths are this agent's proposal (the brief gives none); cues total about 6
 - Everything the brief asks for: A with 3 takes plus B1 to B4, about 3,340 credits.
 - No automatic retries; anything more is a new quote. Same key for B1 to B4 is asked in the prompt but not guaranteed by the model.
 
+Client's order of use if only part is chosen (cl-3.services.video, 23:10 UTC): two takes of A first, then B1 to B4, then the third take of A. B1 to B4 in the same key and tempo family; B2 a faster variation of B1.
+
 ## Open for Dinis
 1. Which: A with 2 takes, A with 3, and the cues B1 to B4 or not?
 2. Whose ElevenLabs credits pay for account C work: account B's plan (elevenlabs.b), or other? Not assumed.
