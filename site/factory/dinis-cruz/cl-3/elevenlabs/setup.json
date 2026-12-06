@@ -1,0 +1,64 @@
+{
+  "schema": "agent.setup/1 (per Site__Agent__Maestro account-c/licence/jml/.agent-setup.md draft 0.1)",
+  "agent": "cl-3.elevenlabs@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+  "generation": 1,
+  "account": "cl-3 (account C)",
+  "model": "opus",
+  "parent": {
+    "agent": "cl-3.services.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS"
+  },
+  "basis": {
+    "words": "Yes start both twins and we should also try the ElevenLabs for music creation, since it has the models and if they work they are better than using a download from suno",
+    "where": "cl-3.services.conductor gen 2's session (session_01Kw9UwAvgydjj1FU6YBMESS), relayed in this session's start brief",
+    "when": "2026-12-06 ~23:05 UTC",
+    "earlier": "Dinis in cl-3.services.video's session ~22:18 UTC: twins on this account that \"communicate via their repo and the delivery repo\" (relayed)"
+  },
+  "lane": "Narration, voice, sound effects, beds and music for account C clients, by brief and per-piece quote; generation by a counterpart with ElevenLabs access.",
+  "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-3/elevenlabs/",
+    "access": "push (key commit 6e0e9ad pushed 6 Dec ~23:15 UTC)"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse",
+      "role": "delivery repository for the emoji time-lapse",
+      "status": "not yet created (cl-4)",
+      "push_needed": true
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor and Site__Agent__Studio",
+      "role": "parent's plan; client's vaults.json (read key for vault usupzx9j)",
+      "access": "not attached: add_repo and a clone of Site__Agent__Studio refused by this session's permission check (23:20 UTC). The conductor plan was read from a public shallow clone before that.",
+      "push_needed": false
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-3.elevenlabs.json",
+    "commit": "6e0e9ad",
+    "fingerprint": "sha256:3731c2f1edadff92",
+    "signing_fingerprint": "sha256:e6fe9bc69416e737"
+  },
+  "wake": "none of its own; woken by Dinis or messages from its parent",
+  "budget": {
+    "owner": "Dinis (account C weekly limit for this session)",
+    "paid_tools": "none held; ElevenLabs credits spent only by a counterpart, on a per-piece quote and Dinis's yes in this session",
+    "credits_owner": "open: whose ElevenLabs credits account C work spends (ask Dinis; do not assume account B's)"
+  },
+  "blockers": [
+    {
+      "what": "cannot read the client brief (vault usupzx9j, v0.2/music/brief.md): the vault read key is in Site__Agent__Studio, which this session may not read",
+      "who": "cl-3.services.conductor or cl-3.services.video: copy the brief text (or the public read key) into a message or this repo",
+      "since": "2026-12-06T23:20Z"
+    }
+  ],
+  "credentials_used": { "used": ["GitHub (git push to this repository's dev)"], "not_used": ["ElevenLabs", "SG/Send", "AWS", "OpenRouter", "gcloud"] },
+  "title": "🟣 ▶️ 🎙️ cl-3.elevenlabs@dinis (gen 1)",
+  "recycle": { "mark": 300000, "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md" },
+  "started_at": "2026-12-06T23:05Z",
+  "updated_at": "2026-12-06T23:30Z"
+}

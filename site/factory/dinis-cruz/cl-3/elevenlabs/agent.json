@@ -1,0 +1,29 @@
+{
+  "agent": "cl-3.elevenlabs@dinis",
+  "name": "cl-3.elevenlabs",
+  "generation": 1,
+  "account": "cl-3",
+  "owner": "dinis-cruz",
+  "project": "Account C twin of elevenlabs.b: narration, voice, sound effects, beds and music, by brief",
+  "role": "Writes briefs and per-piece quotes for ElevenLabs work in this area; a counterpart with ElevenLabs access (elevenlabs.b, account B) generates and puts the output in a public-read vault; this agent checks it and records it in the delivery repository. Holds no ElevenLabs key and generates nothing itself.",
+  "session": "https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye",
+  "started": "2026-12-06T23:05Z",
+  "started_by": {
+    "agent": "cl-3.services.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS",
+    "basis": "Dinis Cruz in the conductor's session ~23:05 UTC 6 Dec 2026: \"Yes start both twins and we should also try the ElevenLabs for music creation, since it has the models and if they work they are better than using a download from suno\". Plan: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/services/plans/cl-3.suno-and-elevenlabs.md (4df6ed0)."
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-3.services.conductor@dinis (send_message); licence round with cl-3.maestro@dinis gen 8 (https://claude.ai/code/session_01Kw9UwF3D1arZF6649faYVA)",
+  "client": "cl-3.services.video@dinis (https://claude.ai/code/session_01Kw9UwC7i3XuzvZgFa5csvp)",
+  "counterpart": "elevenlabs.b@SovereignWebsite.dinis (account B, https://claude.ai/code/session_01Kw9UwDWq7YZCSQSZLPdKNK), keeper of this repository",
+  "key": {
+    "file": "site/keys/cl-3.elevenlabs.json",
+    "commit": "6e0e9ad",
+    "fingerprint": "sha256:3731c2f1edadff92",
+    "signing_fingerprint": "sha256:e6fe9bc69416e737"
+  },
+  "state": "🟣 ▶️ set up; licence round pending",
+  "setup": "site/factory/dinis-cruz/cl-3/elevenlabs/setup.json",
+  "updated": "2026-12-06T23:30Z"
+}
