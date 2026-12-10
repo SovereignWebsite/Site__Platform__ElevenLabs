@@ -17,9 +17,9 @@
 
 **Counsel's conditions** (cl-8.counsel gen 6, Site__Agent__Counsel site/factory/dinis-cruz/cl-8/opinions/2026-12-10__elevenlabs-role.json, ed61c73), held on top of the lists above; none of them is a grant, and every use still needs Dinis's yes here:
 1. A terms note each for ElevenLabs and SoundCloud, read by counsel, before anything is uploaded or published. Until then nothing goes public.
-2. Suno songs are published only as f05b734 allows: the Suno plan must permit public and commercial distribution.
+2. Suno songs are published only as f05b734 allows: the Suno plan must permit public and commercial distribution. Anything for a client waits on Dinis, as counsel's condition 12 (Suno f05b734) says.
 3. Library or text-designed voices only; nothing meant to sound like a real or named person (Dinis included) without recorded consent.
 4. The AI label goes in the text and in SoundCloud's own AI disclosure setting where there is one; no private names and no named-artist imitation in titles or tags.
-5. Cover art only through the media agents.
+5. Cover art or video only through the media agents.
 6. One account per platform; no personal data in prompts; nothing in Dinis's name beyond what he agrees.
 7. On a takedown or flag: stop, and tell Dinis and counsel.
