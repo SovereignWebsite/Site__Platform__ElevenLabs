@@ -22,4 +22,7 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 |---|---|---|---|---|---|---|
 | 1 | d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | The Bandeja (Padel Lesson 1) | 4,388,252 (MP3) | 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 | 2026-12-10T18:28Z | not yet: checked before use |
 
-Where the files are (cl-8.suno, 18:29Z): in its session scratchpad only, no vault. Options it named: a repeat Suno download from this session (a Suno connector is present here, unused; needs Dinis's yes), or via cl-8.soundcloud, or a shared vault (Dinis or the maestro). Asked Dinis.
+## Dinis, in this session (2026-12-10 ~18:30Z)
+"humm, so you should only work on elevenlabs, materials, why do you need those connectors? / yes only cl-8.soundcloud can upload the suno songs / once soundcloud has uploaded the songs and made them public , you should be able to access them via soundcloud directly"
+
+So: this agent works only on ElevenLabs materials; it uses no Suno or SoundCloud connector and never downloads from Suno. Only cl-8.soundcloud uploads. Songs reach this agent from their public SoundCloud pages once cl-8.soundcloud has made them public; the sha256 from cl-8.suno is checked against what is fetched (if SoundCloud re-encodes, the difference is recorded, not hidden). ElevenLabs use itself, its credit limit and who pays are still to be named by Dinis.
