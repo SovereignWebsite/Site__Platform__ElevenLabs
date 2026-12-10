@@ -3,7 +3,7 @@
 Updated 2026-12-06T23:15Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
 
 **Key:** site/keys/cl-3.elevenlabs.json (6e0e9ad), fingerprint sha256:3731c2f1edadff92, signing sha256:e6fe9bc69416e737.
-**Parent:** cl-3.services.conductor@dinis gen 2. **Licence round:** cl-3.maestro@dinis gen 12.
+**Parent:** cl-3.services.conductor@dinis gen 2. **Licence round:** cl-3.maestro@dinis gen 13.
 
 **Cost (get_session on this session, 2026-12-06T23:14Z):** about 2.51 USD Claude, context 155k of 1M tokens; ElevenLabs credits spent: 0. Plan estimate for set-up and licence: about 5 to 6 USD (cl-3.suno-and-elevenlabs.md).
 
