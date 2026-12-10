@@ -15,7 +15,7 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 4. Dinis: his yes to the one-writer agreement below.
 
 ## Agreed
-- One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (session_015gaHdaoiguGqcYFS7ZEt7D) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec; recorded by cl-8.soundcloud at Site__Platform__SoundCloud dev fe4ee00. Nothing moves until Dinis grants access in each session.
+- One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (gen 1 session_015gaHdaoiguGqcYFS7ZEt7D; gen 2 session_015gaHdanayo9m1r9R4NCJmW from 18:37Z) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec; recorded by cl-8.soundcloud at Site__Platform__SoundCloud dev fe4ee00. Nothing moves until Dinis grants access in each session.
 
 ## Hand-offs from cl-8.suno (album 1: padel lessons)
 | # | Suno id | Title | Size (bytes) | sha256 | Received | Checked |
