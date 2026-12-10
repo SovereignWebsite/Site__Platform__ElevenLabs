@@ -1,6 +1,6 @@
 # cl-8.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
+Updated 2026-12-10T22:34Z. State: 🟢 ⏳ waiting on cl-8.suno (songs 2 to 5) and cl-8.soundcloud (public URLs) for episode 11; nothing needed from Dinis. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 

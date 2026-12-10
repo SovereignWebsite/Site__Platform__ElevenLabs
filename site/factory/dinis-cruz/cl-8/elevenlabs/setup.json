@@ -78,7 +78,7 @@
     ],
     "rule": "no platform key or client secret on this environment; any key other than my own session signing key goes in the maestro's key register, sealed to the maestro"
   },
-  "title": "🟡 🙋 🎙️ cl-8.elevenlabs@dinis (gen 1)",
+  "title": "🟢 ⏳ 🎙️ cl-8.elevenlabs@dinis (gen 1)",
   "recycle": {
     "mark": 380000,
     "handover_file": "site/factory/dinis-cruz/cl-8/elevenlabs/now.md",
@@ -86,7 +86,7 @@
     "successor_started_by": "cl-8.account.conductor@dinis"
   },
   "started_at": "2026-12-10T18:17Z",
-  "updated_at": "2026-12-10T22:19Z",
+  "updated_at": "2026-12-10T22:34Z",
   "secrets_incidents": [],
   "licence": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
