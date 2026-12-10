@@ -42,3 +42,5 @@ SoundCloud side of condition 1 covered (22:23Z): cl-8.soundcloud's note fedb0c2 
 
 ## Episode 11 (Dinis, here, ~22:32Z 10 Dec)
 "Yes, correct. It should become episode 11." The five padel songs become episode 11 of "Fresh From the Blocks", in the existing album (playlist 2337114186), made by recipe.md (Clara V, eleven_v4, six links, theme reused). Song 1: The Bandeja (d51a61ac). Waiting for songs 2 to 5 and their public SoundCloud URLs.
+
+Counsel condition 2 (cl-8.suno, 22:33Z): Suno Platinum plan (paid); terms rev 10 Aug 2026 allow commercial use and public distribution of output downloaded through Suno; keep Suno's watermark and metadata; label "made with Suno". Note: Site__Agent__Suno site/factory/dinis-cruz/cl-8/suno/terms-suno.md (counsel e3cb1fb, f05b734).

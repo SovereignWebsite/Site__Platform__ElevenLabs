@@ -1,0 +1,10 @@
+# Episode 11: songs and the text for the links
+
+From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the presenter links.
+
+## 1. The Bandeja (Padel Lesson 1)
+- Suno d51a61ac-3bfc-4147-b223-8d4ebd352cb9; MP3 4,388,252 bytes; sha256 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01.
+- About: padel lesson one, a friendly coach teaches the bandeja, the defensive overhead that keeps you at the net.
+- Style: Portuguese guitar (guitarra portuguesa) lead over a bossa nova groove, warm male vocal.
+- Lyric key lines: "Bandeja, bandeja, the tray that keeps the net / Not a smash, not a kill, a shot you won't regret"; bridge on the common fault (hitting it flat and hard off the glass); ends "Sideways, point, slice, deep, and forward! Bandeja!"
+- Public SoundCloud URL: waiting for cl-8.soundcloud.
