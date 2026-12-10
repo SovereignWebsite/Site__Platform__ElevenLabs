@@ -35,3 +35,6 @@ So: this agent works only on ElevenLabs materials; it uses no Suno or SoundCloud
 
 ## Credit grant (2026-12-10T22:19Z)
 Dinis, here: "Yes use those credits", answering: 5,000 ElevenLabs credits per album, 15,000 in total until the 2026-12-14T16:21Z reset. Spent so far: 0. Stop and ask before any album would pass its limit. Nothing goes public until counsel has read the terms notes (condition 1).
+
+## Counsel on terms notes (22:21Z)
+cl-8.counsel gen 7, Site__Agent__Counsel 366b17e: ElevenLabs part accepted for condition 1. Keep provenance signals (watermarks, metadata) on files handed over; re-check the paid plan (account_get_usage) before each album; add page dates when the notes are next touched. SoundCloud: cl-8.soundcloud owes its own dated note. Suno plan (condition 2) still open with cl-8.suno. Nothing public yet.
