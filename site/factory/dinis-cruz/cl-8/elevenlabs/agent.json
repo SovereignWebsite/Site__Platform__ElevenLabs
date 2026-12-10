@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.elevenlabs@dinis",
+  "name": "cl-8.elevenlabs",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "project": "Albums and episodes from cl-8.suno's songs, built with ElevenLabs and published to SoundCloud, every 5 songs",
+  "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
+  "started": "2026-12-10T18:17Z",
+  "started_by": {
+    "agent": "cl-8.account.conductor@dinis (gen 9)",
+    "session": "session_015gaHde9X95DJqRgoFdaXsk",
+    "basis": "Dinis Cruz in cl-8.suno's session, event 02a7ab38, 2026-12-10 18:15:19Z. Start prompt: Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-10__elevenlabs-gen1.md (95d77d9)."
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.account.conductor@dinis",
+  "supplier": "cl-8.suno@dinis (session_015gaHdadKMu5qdPqyVJyWuw): Suno id, title, size and sha256 of each best take",
+  "key": {
+    "file": "site/keys/cl-8.elevenlabs.json",
+    "commit": "e8f5a72",
+    "fingerprint": "sha256:905360eddbe9c1f9",
+    "signing_fingerprint": "sha256:c274f32a00694393"
+  },
+  "state": "🟡 🙋 waiting for Dinis: access, plan, credit limit, SoundCloud account",
+  "updated": "2026-12-10T18:45Z"
+}
