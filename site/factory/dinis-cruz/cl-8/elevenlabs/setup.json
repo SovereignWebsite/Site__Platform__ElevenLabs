@@ -6,7 +6,10 @@
   "account": "cl-8",
   "model": "claude-opus-5-5 (get_session session_context.model and last_served_model, 2026-12-10T18:23Z)",
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
-  "parent": {"agent": "cl-8.account.conductor@dinis (gen 9)", "session": "session_015gaHde9X95DJqRgoFdaXsk"},
+  "parent": {
+    "agent": "cl-8.account.conductor@dinis (gen 9)",
+    "session": "session_015gaHde9X95DJqRgoFdaXsk"
+  },
   "basis": {
     "words": "can you ask the conductor to start a SoundCloud and to start an 11 Labs session here, and I'll give them access to. And yes, and one download song per 8 hours",
     "where": "typed by Dinis Cruz in cl-8.suno's session (session_015gaHdadKMu5qdPqyVJyWuw), event 02a7ab38; workflow in event fd21e79d (18:13:28Z)",
@@ -15,26 +18,85 @@
   },
   "lane": "Every 5 songs handed over by cl-8.suno, builds the album or episode with ElevenLabs and hands the file (size, sha256, order, text) to cl-8.soundcloud, the only SoundCloud writer. Does not log in to SoundCloud, download from Suno, or act for the Factory.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
-  "home_repository": {"repo": "SovereignWebsite/Site__Platform__ElevenLabs", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/elevenlabs/", "note": "named in the start prompt; JML J5 (no agent-type home) noted, not blocking"},
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-8/elevenlabs/",
+    "note": "Site__Platform__ElevenLabs is this agent's delivery repository doubling as its home; no agent-type home and no cell (JML J5, not blocking)"
+  },
   "working_repositories": [
-    {"repo": "SovereignWebsite/Site__Platform__ElevenLabs", "branch": "dev", "access": "push", "push_needed": true, "checked": "2026-12-10T18:23Z"}
+    {
+      "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+      "branch": "dev",
+      "access": "push",
+      "push_needed": true,
+      "checked": "2026-12-10T18:23Z"
+    }
   ],
-  "read_only_clones": ["Site__Agent__Conductor", "Site__Agent__Suno", "Site__Agent__Maestro (public shallow clones, read once)"],
-  "key": {"file": "site/keys/cl-8.elevenlabs.json", "commit": "e8f5a72", "fingerprint": "sha256:905360eddbe9c1f9", "signing_fingerprint": "sha256:c274f32a00694393", "kind": "session signing key; private half never read, printed or moved; ends with this session"},
+  "read_only_clones": [
+    "Site__Agent__Conductor",
+    "Site__Agent__Suno",
+    "Site__Agent__Maestro (public shallow clones, read once)"
+  ],
+  "key": {
+    "file": "site/keys/cl-8.elevenlabs.json",
+    "commit": "e8f5a72",
+    "fingerprint": "sha256:905360eddbe9c1f9",
+    "signing_fingerprint": "sha256:c274f32a00694393",
+    "kind": "session signing key; private half never read, printed or moved; ends with this session"
+  },
   "wake": "none of its own; woken by Dinis or by messages (cl-8.suno hand-offs)",
   "budget": {
     "owner": "open: Dinis to name",
-    "paid_tools": [{"tool": "ElevenLabs (connector present in session, unused)", "plan": "open: Dinis to name", "credit_limit": "open: Dinis to name"}],
+    "paid_tools": [
+      {
+        "tool": "ElevenLabs (connector present in session, unused)",
+        "plan": "open: Dinis to name",
+        "credit_limit": "open: Dinis to name"
+      }
+    ],
     "quote_rule": "per album: what (narration, links, length), model, takes, credits and USD, who pays; Dinis's yes in this session before any generation; actual against quote after; no automatic retries",
     "credits_owner": "open: Dinis to name; not assumed",
     "soundcloud_account": "open: Dinis to name; uploads by cl-8.soundcloud only",
     "cost_line": "now.md (from get_session)"
   },
-  "credentials_used": {"used": ["GitHub (git push to Site__Platform__ElevenLabs dev)"], "not_used": ["ElevenLabs", "SoundCloud", "Suno", "any other connector"], "rule": "no platform key or client secret on this environment; any key other than my own session signing key goes in the maestro's key register, sealed to the maestro"},
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to Site__Platform__ElevenLabs dev)"
+    ],
+    "not_used": [
+      "ElevenLabs",
+      "SoundCloud",
+      "Suno",
+      "any other connector"
+    ],
+    "rule": "no platform key or client secret on this environment; any key other than my own session signing key goes in the maestro's key register, sealed to the maestro"
+  },
   "title": "🟡 🙋 🎙️ cl-8.elevenlabs@dinis (gen 1)",
-  "recycle": {"mark": 380000, "handover_file": "site/factory/dinis-cruz/cl-8/elevenlabs/now.md", "rule": "restart.md; an agent Dinis is actively working with relies on compaction instead", "successor_started_by": "cl-8.account.conductor@dinis"},
+  "recycle": {
+    "mark": 380000,
+    "handover_file": "site/factory/dinis-cruz/cl-8/elevenlabs/now.md",
+    "rule": "restart.md; an agent Dinis is actively working with relies on compaction instead",
+    "successor_started_by": "cl-8.account.conductor@dinis"
+  },
   "started_at": "2026-12-10T18:17Z",
-  "updated_at": "2026-12-10T18:25Z",
+  "updated_at": "2026-12-10T18:26Z",
   "secrets_incidents": [],
-  "licence": {"issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)", "reviewers": ["cl-8.jml (f81d05c)", "cl-8.security (48a2654)", "cl-8.accountant (dfa4e90)", "cl-3.abp (pending)"], "state": "conditions being met"}
+  "licence": {
+    "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
+    "reviewers": [
+      "cl-8.jml (f81d05c)",
+      "cl-8.security (48a2654)",
+      "cl-8.accountant (dfa4e90)",
+      "cl-3.abp (pending)"
+    ],
+    "state": "conditions being met"
+  },
+  "blockers": [
+    {
+      "what": "JML J3 compact hook: .claude/settings.json and tools/after-compact.sh at the repository root, outside this agent's area, in a repository other agents share",
+      "who": "Dinis (yes in this session); conductor and issuer told",
+      "since": "2026-12-10T18:25Z"
+    }
+  ]
 }
