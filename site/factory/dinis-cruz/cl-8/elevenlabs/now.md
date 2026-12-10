@@ -26,3 +26,9 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 "humm, so you should only work on elevenlabs, materials, why do you need those connectors? / yes only cl-8.soundcloud can upload the suno songs / once soundcloud has uploaded the songs and made them public , you should be able to access them via soundcloud directly"
 
 So: this agent works only on ElevenLabs materials; it uses no Suno or SoundCloud connector and never downloads from Suno. Only cl-8.soundcloud uploads. Songs reach this agent from their public SoundCloud pages once cl-8.soundcloud has made them public; the sha256 from cl-8.suno is checked against what is fetched (if SoundCloud re-encodes, the difference is recorded, not hidden). ElevenLabs use itself, its credit limit and who pays are still to be named by Dinis.
+
+## Readiness (2026-12-10T18:40Z)
+- Dinis, here, ~18:38Z: "we are now going to create new songs using suno (and publish them to sound cloud) which you will need to create the audio for the album / we should be ok for credits, since you don't need to use a lot of them, right? so can you give you a decent amount that is realistic and ok". Read as: ElevenLabs is this agent's tool for the album audio; the limit is to be proposed by this agent and agreed by Dinis.
+- ElevenLabs account_get_usage (read only, no credit): Creator tier, 61,822 of 131,000 credits used, 69,178 left, reset 2026-12-14T16:21Z. Spent by this agent: 0.
+- soundcloud.com reachable from here (HTTP 200); ffmpeg present for joining the album.
+- Licence: JML, security, accountant pass; ABP pending; issuer not yet issued.
