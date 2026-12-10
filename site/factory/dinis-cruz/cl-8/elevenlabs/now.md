@@ -38,3 +38,4 @@ Dinis, here: "Yes use those credits", answering: 5,000 ElevenLabs credits per al
 
 ## Counsel on terms notes (22:21Z)
 cl-8.counsel gen 7, Site__Agent__Counsel 366b17e: ElevenLabs part accepted for condition 1. Keep provenance signals (watermarks, metadata) on files handed over; re-check the paid plan (account_get_usage) before each album; add page dates when the notes are next touched. SoundCloud: cl-8.soundcloud owes its own dated note. Suno plan (condition 2) still open with cl-8.suno. Nothing public yet.
+SoundCloud side of condition 1 covered (22:23Z): cl-8.soundcloud's note fedb0c2 and counsel's opinion 9c6f7b3. Uploads still wait on Dinis; Suno plan (condition 2) still open.
