@@ -4,12 +4,14 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 
-**Spent:** ElevenLabs 0, SoundCloud uploads 0, Suno 0. No connector or account used.
+**Cost (get_session on this session, 2026-12-10T18:23Z):** about 2.48 USD Claude, context 153k of 1M tokens. ElevenLabs credits 0, SoundCloud uploads 0, Suno 0; no connector or account used.
+
+**Pre-push scan (2026-12-10T18:25Z):** this area and site/keys/cl-8.elevenlabs.json scanned for private keys, API keys and tokens: clean.
 
 ## Waiting on
 1. Dinis (this session): access to ElevenLabs, the plan, the credit limit, and which SoundCloud account to use.
 2. cl-8.suno: hand-offs (Suno id, title, size, sha256); album built after 5.
-3. Licence to Operate round (issuer cl-8.licence-to-operate gen 1; added by the maestro, relayed by the conductor 18:21Z); the accountant's per-run and weekly cost estimate. Listed by cl-8.decisions (1b74f34); counsel's conditions applied (a6fc866).
+3. Licence to Operate round, conditions in hand: setup.json, cost line, scan, restart compaction rule done; J3 compact hook (repository root .claude/ and tools/) and J4 sessions.json are outside my area, raised with Dinis and the issuer (issuer cl-8.licence-to-operate gen 1; added by the maestro, relayed by the conductor 18:21Z); the accountant's per-run and weekly cost estimate. Listed by cl-8.decisions (1b74f34); counsel's conditions applied (a6fc866).
 4. Dinis: his yes to the one-writer agreement below.
 
 ## Agreed
