@@ -9,8 +9,8 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 ## Waiting on
 1. Dinis (this session): access to ElevenLabs, the plan, the credit limit, and which SoundCloud account to use.
 2. cl-8.suno: hand-offs (Suno id, title, size, sha256); album built after 5.
-3. cl-8.decisions (listing) and cl-8.counsel (role.md review); cl-8.licence-to-operate when it asks.
+3. Licence to Operate round (issuer cl-8.licence-to-operate gen 1; added by the maestro, relayed by the conductor 18:21Z); the accountant's per-run and weekly cost estimate. Listed by cl-8.decisions (1b74f34); counsel's conditions applied (a6fc866).
 4. Dinis: his yes to the one-writer agreement below.
 
 ## Agreed
-- One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (session_015gaHdaoiguGqcYFS7ZEt7D) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec. Nothing moves until Dinis grants access in each session.
+- One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (session_015gaHdaoiguGqcYFS7ZEt7D) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec; recorded by cl-8.soundcloud at Site__Platform__SoundCloud dev fe4ee00. Nothing moves until Dinis grants access in each session.
