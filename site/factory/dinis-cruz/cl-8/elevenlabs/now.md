@@ -21,3 +21,5 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 | # | Suno id | Title | Size (bytes) | sha256 | Received | Checked |
 |---|---|---|---|---|---|---|
 | 1 | d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | The Bandeja (Padel Lesson 1) | 4,388,252 (MP3) | 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 | 2026-12-10T18:28Z | not yet: checked before use |
+
+Where the files are (cl-8.suno, 18:29Z): in its session scratchpad only, no vault. Options it named: a repeat Suno download from this session (a Suno connector is present here, unused; needs Dinis's yes), or via cl-8.soundcloud, or a shared vault (Dinis or the maestro). Asked Dinis.
