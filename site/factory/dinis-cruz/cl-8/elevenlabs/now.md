@@ -16,3 +16,8 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 
 ## Agreed
 - One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (session_015gaHdaoiguGqcYFS7ZEt7D) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec; recorded by cl-8.soundcloud at Site__Platform__SoundCloud dev fe4ee00. Nothing moves until Dinis grants access in each session.
+
+## Hand-offs from cl-8.suno (album 1: padel lessons)
+| # | Suno id | Title | Size (bytes) | sha256 | Received | Checked |
+|---|---|---|---|---|---|---|
+| 1 | d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | The Bandeja (Padel Lesson 1) | 4,388,252 (MP3) | 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 | 2026-12-10T18:28Z | not yet: checked before use |
