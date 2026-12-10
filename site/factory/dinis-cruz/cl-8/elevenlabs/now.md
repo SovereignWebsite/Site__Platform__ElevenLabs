@@ -32,3 +32,6 @@ So: this agent works only on ElevenLabs materials; it uses no Suno or SoundCloud
 - ElevenLabs account_get_usage (read only, no credit): Creator tier, 61,822 of 131,000 credits used, 69,178 left, reset 2026-12-14T16:21Z. Spent by this agent: 0.
 - soundcloud.com reachable from here (HTTP 200); ffmpeg present for joining the album.
 - Licence: JML, security, accountant pass; ABP pending; issuer not yet issued.
+
+## Credit grant (2026-12-10T22:19Z)
+Dinis, here: "Yes use those credits", answering: 5,000 ElevenLabs credits per album, 15,000 in total until the 2026-12-14T16:21Z reset. Spent so far: 0. Stop and ask before any album would pass its limit. Nothing goes public until counsel has read the terms notes (condition 1).

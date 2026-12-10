@@ -50,15 +50,21 @@
     "owner": "Dinis Cruz (approves every spend in this session); whose credits pay is credits_owner, still open",
     "paid_tools": [
       {
-        "tool": "ElevenLabs (connector present in session, unused)",
-        "plan": "open: Dinis to name",
-        "credit_limit": "open: Dinis to name"
+        "tool": "ElevenLabs (connector in this session)",
+        "plan": "Creator (account_get_usage, 18:40Z)",
+        "credit_limit": "5,000 credits per album; 15,000 in total until the reset of 2026-12-14T16:21Z"
       }
     ],
     "quote_rule": "per album: what (narration, links, length), model, takes, credits and USD, who pays; Dinis's yes in this session before any generation; actual against quote after; no automatic retries",
-    "credits_owner": "open: Dinis to name; not assumed",
+    "credits_owner": "the ElevenLabs account connected to this session (Creator plan), per Dinis's yes",
     "soundcloud_account": "open: Dinis to name; uploads by cl-8.soundcloud only",
-    "cost_line": "now.md (from get_session)"
+    "cost_line": "now.md (from get_session)",
+    "granted": {
+      "words": "Yes use those credits",
+      "by": "Dinis Cruz, in this session",
+      "when": "2026-12-10T22:19Z",
+      "answering": "Shall I work to 5,000 ElevenLabs credits per album and 15,000 in total until the 14 Dec reset?"
+    }
   },
   "credentials_used": {
     "used": [
@@ -80,7 +86,7 @@
     "successor_started_by": "cl-8.account.conductor@dinis"
   },
   "started_at": "2026-12-10T18:17Z",
-  "updated_at": "2026-12-10T18:54Z",
+  "updated_at": "2026-12-10T22:19Z",
   "secrets_incidents": [],
   "licence": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
