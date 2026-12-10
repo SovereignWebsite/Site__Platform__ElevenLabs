@@ -4,7 +4,7 @@
   "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
   "generation": 1,
   "account": "cl-8",
-  "model": "claude-opus-5-5 (get_session session_context.model and last_served_model, 2026-12-10T18:23Z)",
+  "model": "opus (from get_session, 2026-12-10T18:23Z)",
   "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
   "parent": {
     "agent": "cl-8.account.conductor@dinis (gen 9)",
@@ -47,7 +47,7 @@
   },
   "wake": "none of its own; woken by Dinis or by messages (cl-8.suno hand-offs)",
   "budget": {
-    "owner": "open: Dinis to name",
+    "owner": "Dinis Cruz (approves every spend in this session); whose credits pay is credits_owner, still open",
     "paid_tools": [
       {
         "tool": "ElevenLabs (connector present in session, unused)",
@@ -80,7 +80,7 @@
     "successor_started_by": "cl-8.account.conductor@dinis"
   },
   "started_at": "2026-12-10T18:17Z",
-  "updated_at": "2026-12-10T18:26Z",
+  "updated_at": "2026-12-10T18:28Z",
   "secrets_incidents": [],
   "licence": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
