@@ -1,4 +1,4 @@
-# Episode 11: songs and the text for the links
+# Episode 12 (padel): songs and the text for the links
 
 From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the presenter links.
 

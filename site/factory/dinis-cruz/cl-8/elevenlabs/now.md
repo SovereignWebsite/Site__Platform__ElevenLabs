@@ -1,6 +1,6 @@
 # cl-8.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-10T22:34Z. State: 🟡 🙋 asking Dinis: episode number (an episode 11 was begun on 4 Dec). Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
+Updated 2026-12-10T23:38Z. State: 🟢 ⏳ waiting on cl-8.suno (2 non-padel songs for episode 11; padel songs for 12) and cl-8.soundcloud (uploads, public URLs). Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 
@@ -17,7 +17,7 @@ Updated 2026-12-10T22:34Z. State: 🟡 🙋 asking Dinis: episode number (an epi
 ## Agreed
 - One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (gen 1 session_015gaHdaoiguGqcYFS7ZEt7D; gen 2 session_015gaHdanayo9m1r9R4NCJmW from 18:37Z) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec; recorded by cl-8.soundcloud at Site__Platform__SoundCloud dev fe4ee00. Nothing moves until Dinis grants access in each session.
 
-## Hand-offs from cl-8.suno (episode 11: padel lessons)
+## Hand-offs from cl-8.suno (episode 12: padel lessons)
 | # | Suno id | Title | Size (bytes) | sha256 | Received | Checked |
 |---|---|---|---|---|---|---|
 | 1 | d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | The Bandeja (Padel Lesson 1) | 4,388,252 (MP3) | 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 | 2026-12-10T18:28Z | not yet: checked before use |
@@ -47,3 +47,9 @@ Counsel condition 2 (cl-8.suno, 22:33Z): Suno Platinum plan (paid); terms rev 10
 
 ## Episode number clash (22:35Z)
 cl-8.soundcloud gen 2: Site__Platform__SoundCloud site/data/published.json already lists three songs of 4 Dec as "episode 11" in their public SoundCloud descriptions: The Five-Hour Nap (1st), Five Minutes at Gmail (2nd), Colder Than London (3rd). suno.b's production paused that night, so episode 11 has 3 of 5 songs and was never made. Asked Dinis: padel as 12, or padel as 11, or complete 11 with two padel songs.
+
+## Episodes 11 and 12 (Dinis, here, ~2026-12-10T23:38Z)
+"Can you upload that song to SoundCloud? And let me ask actually the agent to create 2 more non-paralogidated songs that we can then use to wrap up episode 11, and then we'll do episode 12 on pure paddle."
+- Episode 11: The Five-Hour Nap, Five Minutes at Gmail, Colder Than London (4 Dec) plus 2 new non-padel songs Dinis is asking cl-8.suno for.
+- Episode 12: five padel songs, starting with The Bandeja (d51a61ac). The episodes/11/songs.md folder for The Bandeja moves to episodes/12.
+- Upload of The Bandeja: done by cl-8.soundcloud only (Dinis, 18:30Z); it waits for Dinis to log it in. Told Dinis.
