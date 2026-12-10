@@ -1,6 +1,6 @@
 # cl-8.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-10T22:34Z. State: 🟢 ⏳ waiting on cl-8.suno (songs 2 to 5) and cl-8.soundcloud (public URLs) for episode 11; nothing needed from Dinis. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
+Updated 2026-12-10T22:34Z. State: 🟡 🙋 asking Dinis: episode number (an episode 11 was begun on 4 Dec). Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 
@@ -44,3 +44,6 @@ SoundCloud side of condition 1 covered (22:23Z): cl-8.soundcloud's note fedb0c2 
 "Yes, correct. It should become episode 11." The five padel songs become episode 11 of "Fresh From the Blocks", in the existing album (playlist 2337114186), made by recipe.md (Clara V, eleven_v4, six links, theme reused). Song 1: The Bandeja (d51a61ac). Waiting for songs 2 to 5 and their public SoundCloud URLs.
 
 Counsel condition 2 (cl-8.suno, 22:33Z): Suno Platinum plan (paid); terms rev 10 Aug 2026 allow commercial use and public distribution of output downloaded through Suno; keep Suno's watermark and metadata; label "made with Suno". Note: Site__Agent__Suno site/factory/dinis-cruz/cl-8/suno/terms-suno.md (counsel e3cb1fb, f05b734).
+
+## Episode number clash (22:35Z)
+cl-8.soundcloud gen 2: Site__Platform__SoundCloud site/data/published.json already lists three songs of 4 Dec as "episode 11" in their public SoundCloud descriptions: The Five-Hour Nap (1st), Five Minutes at Gmail (2nd), Colder Than London (3rd). suno.b's production paused that night, so episode 11 has 3 of 5 songs and was never made. Asked Dinis: padel as 12, or padel as 11, or complete 11 with two padel songs.
