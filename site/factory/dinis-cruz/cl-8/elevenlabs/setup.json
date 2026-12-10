@@ -80,7 +80,7 @@
     "successor_started_by": "cl-8.account.conductor@dinis"
   },
   "started_at": "2026-12-10T18:17Z",
-  "updated_at": "2026-12-10T18:28Z",
+  "updated_at": "2026-12-10T18:54Z",
   "secrets_incidents": [],
   "licence": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
@@ -92,11 +92,6 @@
     ],
     "state": "conditions being met"
   },
-  "blockers": [
-    {
-      "what": "JML J3 compact hook: .claude/settings.json and tools/after-compact.sh at the repository root, outside this agent's area, in a repository other agents share",
-      "who": "Dinis (yes in this session); conductor and issuer told",
-      "since": "2026-12-10T18:25Z"
-    }
-  ]
+  "blockers": [],
+  "compact_hook": "kept by infra (cl-8.factory) at the repository root; Dinis in cl-8.maestro gen 14's session ~18:52Z 10 Dec: \"yes, infra keeps the root files\""
 }
