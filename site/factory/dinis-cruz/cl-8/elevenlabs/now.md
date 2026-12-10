@@ -17,7 +17,7 @@ Updated 2026-12-10. State: 🟡 🙋 waiting for Dinis. Session: https://claude.
 ## Agreed
 - One writer on SoundCloud (counsel 2927d28): cl-8.soundcloud@dinis (gen 1 session_015gaHdaoiguGqcYFS7ZEt7D; gen 2 session_015gaHdanayo9m1r9R4NCJmW from 18:37Z) does every SoundCloud upload and the series playlist. I hand it each finished album or episode file with its id, title, size and sha256 (plus track order and text); it checks the sha256 first. I never log in to SoundCloud. Both proposed the same, 18:21Z 10 Dec; recorded by cl-8.soundcloud at Site__Platform__SoundCloud dev fe4ee00. Nothing moves until Dinis grants access in each session.
 
-## Hand-offs from cl-8.suno (album 1: padel lessons)
+## Hand-offs from cl-8.suno (episode 11: padel lessons)
 | # | Suno id | Title | Size (bytes) | sha256 | Received | Checked |
 |---|---|---|---|---|---|---|
 | 1 | d51a61ac-3bfc-4147-b223-8d4ebd352cb9 | The Bandeja (Padel Lesson 1) | 4,388,252 (MP3) | 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01 | 2026-12-10T18:28Z | not yet: checked before use |
@@ -39,3 +39,6 @@ Dinis, here: "Yes use those credits", answering: 5,000 ElevenLabs credits per al
 ## Counsel on terms notes (22:21Z)
 cl-8.counsel gen 7, Site__Agent__Counsel 366b17e: ElevenLabs part accepted for condition 1. Keep provenance signals (watermarks, metadata) on files handed over; re-check the paid plan (account_get_usage) before each album; add page dates when the notes are next touched. SoundCloud: cl-8.soundcloud owes its own dated note. Suno plan (condition 2) still open with cl-8.suno. Nothing public yet.
 SoundCloud side of condition 1 covered (22:23Z): cl-8.soundcloud's note fedb0c2 and counsel's opinion 9c6f7b3. Uploads still wait on Dinis; Suno plan (condition 2) still open.
+
+## Episode 11 (Dinis, here, ~22:32Z 10 Dec)
+"Yes, correct. It should become episode 11." The five padel songs become episode 11 of "Fresh From the Blocks", in the existing album (playlist 2337114186), made by recipe.md (Clara V, eleven_v4, six links, theme reused). Song 1: The Bandeja (d51a61ac). Waiting for songs 2 to 5 and their public SoundCloud URLs.
