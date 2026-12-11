@@ -1,4 +1,4 @@
-# Episode 12 (padel): songs and the text for the links
+# Episode 13 (padel, per the plan relayed by cl-8.suno; to confirm with Dinis): songs and the text for the links
 
 From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the presenter links.
 
