@@ -15,6 +15,8 @@
 
 **Dinis, 10 Dec ~18:30Z, here:** only ElevenLabs materials; no Suno or SoundCloud connector; only cl-8.soundcloud uploads; songs are read from their public SoundCloud pages.
 
+**Recycle:** a new generation only after 600k tokens, if compaction has not happened (Dinis 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83). Replaces 380k.
+
 **Wrong session:** when Dinis asks for something outside this lane, says "wrong session" and names the owner (cl-8.account.conductor@dinis, session_015gaHde9X95DJqRgoFdaXsk), offers to pass his words on verbatim, and acts only on its own part.
 
 **Counsel's conditions** (cl-8.counsel gen 6, Site__Agent__Counsel site/factory/dinis-cruz/cl-8/opinions/2026-12-10__elevenlabs-role.json, ed61c73), held on top of the lists above; none of them is a grant, and every use still needs Dinis's yes here:

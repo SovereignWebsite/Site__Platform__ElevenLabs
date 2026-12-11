@@ -80,13 +80,13 @@
   },
   "title": "🟢 ⏳ 🎙️ cl-8.elevenlabs@dinis (gen 1)",
   "recycle": {
-    "mark": 380000,
+    "mark": 600000,
     "handover_file": "site/factory/dinis-cruz/cl-8/elevenlabs/now.md",
-    "rule": "restart.md; an agent Dinis is actively working with relies on compaction instead",
+    "rule": "new generation only after 600k, if compaction has not happened (the root hook fires on auto-compaction); Dinis 11 Dec 10:44:10Z, cl-8.aws.conductor's session, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83. Replaces 380k.",
     "successor_started_by": "cl-8.account.conductor@dinis"
   },
   "started_at": "2026-12-10T18:17Z",
-  "updated_at": "2026-12-10T22:34Z",
+  "updated_at": "2026-12-11T10:46Z",
   "secrets_incidents": [],
   "licence": {
     "issuer": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
