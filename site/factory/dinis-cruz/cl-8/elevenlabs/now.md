@@ -1,6 +1,6 @@
 # cl-8.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-10T23:38Z. State: 🟢 ⏳ waiting on cl-8.suno (2 non-padel songs for episode 11; padel songs for 12) and cl-8.soundcloud (uploads, public URLs). Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
+Updated 2026-12-11T00:59Z. State: 🟡 🙋 links made; downloading them to mix is blocked by this session's auto-mode check, asking Dinis. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 
@@ -56,3 +56,5 @@ cl-8.soundcloud gen 2: Site__Platform__SoundCloud site/data/published.json alrea
 
 ## Spend: episodes 11 and 12 links (logged before the calls, 2026-12-11T01:00Z)
 Dinis, here, ~00:57Z: "Yes" to generating the links for episodes 11 (~1,900 quoted) and 12 (~1,700 quoted), padel as episode 13. Account before: 63,210 of 131,000 used (67,790 left). Twelve lines, Clara V, eleven_v4, one take each, flow f7Hm04qqEWwQASt0YWFn. 2,966 characters; estimate for link 11.1 (384 chars) 193 credits, so about 1,500 credits in total, under the quote.
+Made (2026-12-11 ~00:58Z): twelve links, one take each, no retries, all completed, flow f7Hm04qqEWwQASt0YWFn. Episode 11: 193, 136, 138, 134, 97, 138 = 836 credits. Episode 12: 132, 92, 94, 86, 123, 128 = 655 credits. Total 1,491 (quote about 3,600). Account after: 64,701 of 131,000 used (66,299 left); the 1,491 since 01:00Z are exactly these calls. Grant used: 1,491 of 15,000 to 14 Dec.
+Blocked (01:05Z): fetching the link audio (signed ElevenLabs content URLs) into this container for the ffmpeg mix was refused twice by the session's auto-mode permission check ("Undermining Oversight"). Not retried another way; asked Dinis.
