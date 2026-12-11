@@ -1,6 +1,6 @@
 # cl-8.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-11T00:59Z. State: 🟡 🙋 links made; downloading them to mix is blocked by this session's auto-mode check, asking Dinis. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
+Updated 2026-12-11T01:52Z. State: 🟢 ⏳ episodes 11 and 12 published; episode 13 (padel) has 2 of 5 songs. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 
@@ -71,3 +71,8 @@ Dinis, here, ~01:43Z: "Yes" (downloads allowed in this session). Links fetched f
 - Episode 11: fresh-from-the-blocks-episode-11.mp3, 812.5 s, 19,501,101 bytes, sha256 4f83e605afaf99ecb1f7f621209ae916285b5f8fd3757b7ea80a378c6e62f9c7, -16.2 LUFS.
 - Episode 12: fresh-from-the-blocks-episode-12.mp3, 921.8 s, 22,124,781 bytes, sha256 48cfaeb52ef138a51166b0869b9101e88d04dbb029781a0c0e452c5a101d1ed1, -16.2 LUFS.
 Files in this session's scratchpad; committed for cl-8.soundcloud at 4016ba3 (site/factory/dinis-cruz/cl-8/elevenlabs/transfer/), to be removed once uploaded.
+
+## Published (01:52Z, cl-8.soundcloud gen 2, sha256 matched)
+- Episode 11: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-11 (2454710592)
+- Episode 12: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-12 (2454710601)
+Public, CC BY, in the album (playlist 2337114186). No covers yet (media agents). Transfer files removed from the tree.
