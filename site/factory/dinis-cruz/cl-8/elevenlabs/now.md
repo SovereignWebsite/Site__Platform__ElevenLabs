@@ -65,3 +65,9 @@ cl-8.suno is gen 2 from 11 Dec ~01:00Z: session_015gaHdeJQBofYNEvP6Jka2a (gen 1 
 - Ep 12: jingle-bells-portuguese-guitar; silent-night-fado-guitar; natal-de-elvas-guitarra; pastorinhos-do-deserto; charola-do-ano-bom.
 - Ep 13: the-bandeja-padel-lesson-1.
 (all at https://soundcloud.com/agent-riskmandate-ai/<slug>)
+
+## Episodes 11 and 12 mixed (2026-12-11T01:50Z)
+Dinis, here, ~01:43Z: "Yes" (downloads allowed in this session). Links fetched from the ElevenLabs flow; theme yi30gyzcvvdVpzTacza0 from flow WZm1CpESam1JWC3ignOo (episode 1); songs fetched from their public SoundCloud pages (yt-dlp, AAC 160k stream; the original Suno MP3 sha256 cannot be matched against a SoundCloud stream, so it was not checked). Mixed by recipe.md (two-pass loudnorm, songs -16, voice -15, theme -18, ducking and fades), 0 credits.
+- Episode 11: fresh-from-the-blocks-episode-11.mp3, 812.5 s, 19,501,101 bytes, sha256 4f83e605afaf99ecb1f7f621209ae916285b5f8fd3757b7ea80a378c6e62f9c7, -16.2 LUFS.
+- Episode 12: fresh-from-the-blocks-episode-12.mp3, 921.8 s, 22,124,781 bytes, sha256 48cfaeb52ef138a51166b0869b9101e88d04dbb029781a0c0e452c5a101d1ed1, -16.2 LUFS.
+Files in this session's scratchpad; route to cl-8.soundcloud being agreed.
