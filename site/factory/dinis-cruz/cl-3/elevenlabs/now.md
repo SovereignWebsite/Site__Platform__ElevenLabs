@@ -18,7 +18,7 @@ Updated 2026-12-11T00:30Z. State: 🟣 ▶️ set up; licence round pending. Ses
 
 **Music (Dinis ~00:23 UTC 11 Dec, relayed):** "Yes, for 11 Lab music, we need to look at it." Not a yes to generate; takes only on his yes to a per-piece quote.
 
-**Recycle:** at 380k (hand-over at the top of restart.md); ~319k on 11 Dec 00:24 UTC.
+**Recycle:** at 600k (no new generation before; Site__Agent__Maestro e2afb83); hand-over at the top of restart.md. Compact hook checked 11 Dec 11:10 UTC.
 
 ## Waiting on
 1. Dinis (this session): which pieces and takes in quote.md; who pays (relayed from cl-3.suno's session ~23:40 UTC: the wired account that takes the job; to confirm here); licence for Instagram use.

@@ -98,13 +98,14 @@
   },
   "title": "🟣 ▶️ 🎙️ cl-3.elevenlabs@dinis (gen 1)",
   "recycle": {
-    "mark": 380000,
-    "recycle_by": 380000,
+    "mark": 600000,
+    "recycle_by": 600000,
+    "rule": "no new generation before 600k context_usage (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44 UTC)",
     "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md",
     "successor_started_by": "cl-3.services.conductor@dinis gen 3, on Dinis's yes"
   },
   "started_at": "2026-12-06T23:05Z",
-  "updated_at": "2026-12-11T00:30Z",
+  "updated_at": "2026-12-11T11:12Z",
   "secrets_incidents": [],
   "licence": {
     "round": "opened by cl-3.maestro gen 13",
@@ -115,5 +116,6 @@
     ],
     "files": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.elevenlabs/",
     "state": "pending"
-  }
+  },
+  "compact_hook": "tools/after-compact.sh at the repository root (kept by infra); checked 2026-12-11T11:10Z: finds this key and area. Carry to Site__Agent__ElevenLabs when infra creates it (ask infra; agents do not add root files)."
 }
