@@ -8,3 +8,9 @@ From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the prese
 - Style: Portuguese guitar (guitarra portuguesa) lead over a bossa nova groove, warm male vocal.
 - Lyric key lines: "Bandeja, bandeja, the tray that keeps the net / Not a smash, not a kill, a shot you won't regret"; bridge on the common fault (hitting it flat and hard off the glass); ends "Sideways, point, slice, deep, and forward! Bandeja!"
 - Public SoundCloud URL: waiting for cl-8.soundcloud.
+
+## 2. The Lob (Padel Lesson 2)
+- Suno 8c109e6d-fe80-4558-8a0b-b5b9abf8f8c0 (cl-8.suno gen 2, 01:47Z).
+- About: a padel instructor teaching the defensive lob.
+- Style: West African highlife groove, bright clean electric guitar lead, female vocal.
+- Lyric key lines: "Lob it, lob it, high and deep / Over their heads, the net is yours to keep"; bridge on the common fault (lobbing short, so it gets smashed); ends "Low, open, lift, deep, and forward! The lob!"
