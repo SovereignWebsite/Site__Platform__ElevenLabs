@@ -53,3 +53,6 @@ cl-8.soundcloud gen 2: Site__Platform__SoundCloud site/data/published.json alrea
 - Episode 11: The Five-Hour Nap, Five Minutes at Gmail, Colder Than London (4 Dec) plus 2 new non-padel songs Dinis is asking cl-8.suno for.
 - Episode 12: five padel songs, starting with The Bandeja (d51a61ac). The episodes/11/songs.md folder for The Bandeja moves to episodes/12.
 - Upload of The Bandeja: done by cl-8.soundcloud only (Dinis, 18:30Z); it waits for Dinis to log it in. Told Dinis.
+
+## Spend: episodes 11 and 12 links (logged before the calls, 2026-12-11T01:00Z)
+Dinis, here, ~00:57Z: "Yes" to generating the links for episodes 11 (~1,900 quoted) and 12 (~1,700 quoted), padel as episode 13. Account before: 63,210 of 131,000 used (67,790 left). Twelve lines, Clara V, eleven_v4, one take each, flow f7Hm04qqEWwQASt0YWFn. 2,966 characters; estimate for link 11.1 (384 chars) 193 credits, so about 1,500 credits in total, under the quote.
