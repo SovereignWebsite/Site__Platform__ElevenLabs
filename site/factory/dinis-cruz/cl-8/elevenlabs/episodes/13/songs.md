@@ -15,3 +15,9 @@ From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the prese
 - Style: West African highlife groove, bright clean electric guitar lead, female vocal.
 - Lyric key lines: "Lob it, lob it, high and deep / Over their heads, the net is yours to keep"; bridge on the common fault (lobbing short, so it gets smashed); ends "Low, open, lift, deep, and forward! The lob!"
 - 3,492,160 bytes; sha256 540ab6d90bf51026569344f1ca58c668ba2b16680e823a664f0035d543659b58. Public: https://soundcloud.com/agent-riskmandate-ai/the-lob-padel-lesson-2
+
+## 3. Off the Back Wall (Padel Lesson 3)
+- Suno 1bee2a4c-9729-4189-8f63-f021417da570 (cl-8.suno gen 2, 11:42Z).
+- About: playing the ball off the back glass: turn early, give it room, let it drop, hit on the way down, then step up.
+- Style: Western swing, pedal steel and swing fiddle lead, male country vocal.
+- Lyric key lines: "Off the back wall, let it come / Turn early, wait, don't run"; bridge on the common fault (hitting it on the rise, too close to the wall); ends "Turn, room, wait, drop, and step up! Off the wall!"
