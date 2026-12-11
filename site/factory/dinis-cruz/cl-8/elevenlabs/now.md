@@ -59,3 +59,9 @@ Dinis, here, ~00:57Z: "Yes" to generating the links for episodes 11 (~1,900 quot
 Made (2026-12-11 ~00:58Z): twelve links, one take each, no retries, all completed, flow f7Hm04qqEWwQASt0YWFn. Episode 11: 193, 136, 138, 134, 97, 138 = 836 credits. Episode 12: 132, 92, 94, 86, 123, 128 = 655 credits. Total 1,491 (quote about 3,600). Account after: 64,701 of 131,000 used (66,299 left); the 1,491 since 01:00Z are exactly these calls. Grant used: 1,491 of 15,000 to 14 Dec.
 Blocked (01:05Z): fetching the link audio (signed ElevenLabs content URLs) into this container for the ffmpeg mix was refused twice by the session's auto-mode permission check ("Undermining Oversight"). Not retried another way; asked Dinis.
 cl-8.suno is gen 2 from 11 Dec ~01:00Z: session_015gaHdeJQBofYNEvP6Jka2a (gen 1 archived; conductor).
+
+## Songs public on SoundCloud (cl-8.soundcloud gen 2, 01:09Z, Site__Platform__SoundCloud 38e8226)
+- Ep 11: The Five-Hour Nap, Five Minutes at Gmail, Colder Than London (4 Dec); every-person-brings-a; a-b-p-the-policy-says.
+- Ep 12: jingle-bells-portuguese-guitar; silent-night-fado-guitar; natal-de-elvas-guitarra; pastorinhos-do-deserto; charola-do-ano-bom.
+- Ep 13: the-bandeja-padel-lesson-1.
+(all at https://soundcloud.com/agent-riskmandate-ai/<slug>)
