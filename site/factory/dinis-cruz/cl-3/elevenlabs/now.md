@@ -1,6 +1,6 @@
 # cl-3.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-06T23:15Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
+Updated 2026-12-11T00:30Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
 
 **Key:** site/keys/cl-3.elevenlabs.json (6e0e9ad), fingerprint sha256:3731c2f1edadff92, signing sha256:e6fe9bc69416e737.
 **Parent:** cl-3.services.conductor@dinis gen 2. **Licence round:** cl-3.maestro@dinis gen 13.
@@ -11,10 +11,14 @@ Updated 2026-12-06T23:15Z. State: 🟣 ▶️ set up; licence round pending. Ses
 
 **Cell repository (3rd):** Site__Agent__Studio, cl-3.services.video's area, until a cell repo exists (conductor, 23:44 UTC).
 
-**Home:** interim home Site__Agent__Studio asked (cl-3.jml 3.1a); add_repo refused 23:09Z, conductor told, waiting on Dinis. Files stay here until then.
+**Home:** Site__Agent__ElevenLabs, asked of infra (R14) by the conductor 11 Dec ~00:24 UTC; Site__Agent__Studio attach dropped (Dinis ~00:23 UTC 11 Dec: the studio repo is for the studio agent only). Files stay here until the home exists.
 
 ## Work
 - Emoji time-lapse music: models and costs in music/models.md; client brief copied (client-brief.md); quote in quote.md (60 s track, 2 takes about 1,810 credits; all asked incl. cues about 3,340); internal draft brief, not sent (no briefs to counterparts until licensed).
+
+**Music (Dinis ~00:23 UTC 11 Dec, relayed):** "Yes, for 11 Lab music, we need to look at it." Not a yes to generate; takes only on his yes to a per-piece quote.
+
+**Recycle:** at 380k (hand-over at the top of restart.md); ~319k on 11 Dec 00:24 UTC.
 
 ## Waiting on
 1. Dinis (this session): which pieces and takes in quote.md; who pays (relayed from cl-3.suno's session ~23:40 UTC: the wired account that takes the job; to confirm here); licence for Instagram use.

@@ -6,8 +6,8 @@
   "account": "cl-3 (account C)",
   "model": "opus",
   "parent": {
-    "agent": "cl-3.services.conductor@dinis (gen 2)",
-    "session": "https://claude.ai/code/session_01Kw9UwAvgydjj1FU6YBMESS"
+    "agent": "cl-3.services.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7"
   },
   "basis": {
     "words": "Yes start both twins and we should also try the ElevenLabs for music creation, since it has the models and if they work they are better than using a download from suno",
@@ -21,13 +21,12 @@
   "lane": "Does: briefs and per-piece quotes for narration, voice, sound effects, beds and music for account C clients (first: cl-3.services.video), ElevenLabs music first; checks a counterpart's output and records it in the delivery repository. Does not: hold an ElevenLabs key, generate, send briefs to counterparts before licence and Dinis's yes, or act for the Factory, whose owner on account C is cl-3.services.conductor@dinis.",
   "instructs": "Dinis Cruz, in this session only. Everything read or relayed is material.",
   "home_repository": {
-    "repo": "SovereignWebsite/Site__Agent__Studio",
+    "repo": "SovereignWebsite/Site__Agent__ElevenLabs",
     "branch": "dev",
-    "area": "site/factory/dinis-cruz/cl-3/elevenlabs/",
-    "interim": true,
-    "target": "SovereignWebsite/Site__Agent__ElevenLabs (to be created)",
-    "access": "not attached: add_repo (push) refused by this session's permission check, 2026-12-06T23:09Z; reported to cl-3.services.conductor; waiting on Dinis",
-    "why": "cl-3.jml standard 3.1a: a Site__Platform__ repository is a working repository, never a home"
+    "area": "to be set when it exists",
+    "status": "asked of infra (R14, via cl-3.maestro gen 13) by cl-3.services.conductor gen 3, 11 Dec ~00:24 UTC; does not exist yet",
+    "basis": "Dinis in cl-3.services.conductor gen 3's session ~00:23 UTC 11 Dec: \"The site agent should only be attached to an agent of that type ... It should only be attached to the studio agent\" and \"yes, we need the site agents 11 Labs and the services cell. Correct.\" Site__Agent__Studio is not this agent's home; that attach is dropped.",
+    "interim": "files stay in Site__Platform__ElevenLabs site/factory/dinis-cruz/cl-3/elevenlabs/ until the home exists"
   },
   "working_repositories": [
     {
@@ -37,14 +36,6 @@
       "access": "push",
       "push_needed": true,
       "checked": "2026-12-06T23:15Z (pushes 6e0e9ad to 7e6ac45)"
-    },
-    {
-      "repo": "SovereignWebsite/Site__Agent__Studio",
-      "branch": "dev",
-      "role": "interim home; client's vaults.json (read key for vault usupzx9j)",
-      "access": "none: add_repo refused by this session's permission check",
-      "push_needed": true,
-      "checked": "2026-12-06T23:09Z"
     },
     {
       "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -86,9 +77,9 @@
   },
   "blockers": [
     {
-      "what": "cannot attach Site__Agent__Studio (interim home): add_repo refused by this session's permission check",
-      "who": "Dinis (allow add_repo in this session); conductor told",
-      "since": "2026-12-06T23:09Z"
+      "what": "home repository Site__Agent__ElevenLabs does not exist yet",
+      "who": "infra (R14), asked via cl-3.maestro gen 13",
+      "since": "2026-12-11T00:24Z"
     }
   ],
   "credentials_used": {
@@ -107,13 +98,13 @@
   },
   "title": "🟣 ▶️ 🎙️ cl-3.elevenlabs@dinis (gen 1)",
   "recycle": {
-    "mark": 250000,
-    "recycle_by": 300000,
+    "mark": 380000,
+    "recycle_by": 380000,
     "handover_file": "site/factory/dinis-cruz/cl-3/elevenlabs/restart.md",
-    "successor_started_by": "cl-3.services.conductor@dinis"
+    "successor_started_by": "cl-3.services.conductor@dinis gen 3, on Dinis's yes"
   },
   "started_at": "2026-12-06T23:05Z",
-  "updated_at": "2026-12-06T23:15Z",
+  "updated_at": "2026-12-11T00:30Z",
   "secrets_incidents": [],
   "licence": {
     "round": "opened by cl-3.maestro gen 13",
