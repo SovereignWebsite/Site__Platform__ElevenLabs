@@ -9,7 +9,7 @@ Updated 2026-12-11T00:30Z. State: 🟣 ▶️ set up; licence round pending. Ses
 
 **Licence round:** cl-3.abp pass (ddb483a); cl-3.jml conditions (cb6939c): J2, J3 met in this commit, J1 (home move) blocked on add_repo; cl-3.security-accountant (5675587): conditions met but the environment item (least access on env_01T2uBytEfG6sDqzmjUfqzBc, with cl-3.maestro and Dinis, not this agent's).
 
-**Cell repository (3rd):** Site__Agent__Studio, cl-3.services.video's area, until a cell repo exists (conductor, 23:44 UTC).
+**Cell repository (3rd):** the services cell repository Dinis wants ("yes, we need the site agents 11 Labs and the services cell", ~00:23 UTC 11 Dec); not yet created. Not Site__Agent__Studio.
 
 **Home:** Site__Agent__ElevenLabs, asked of infra (R14) by the conductor 11 Dec ~00:24 UTC; Site__Agent__Studio attach dropped (Dinis ~00:23 UTC 11 Dec: the studio repo is for the studio agent only). Files stay here until the home exists.
 
