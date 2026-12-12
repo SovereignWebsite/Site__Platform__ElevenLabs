@@ -76,3 +76,6 @@ Files in this session's scratchpad; committed for cl-8.soundcloud at 4016ba3 (si
 - Episode 11: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-11 (2454710592)
 - Episode 12: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-12 (2454710601)
 Public, CC BY, in the album (playlist 2337114186). No covers yet (media agents). Transfer files removed from the tree.
+
+## Knee VR narration: quote only (12 Dec 11:33Z)
+cl-8.knee-vr.conductor (session_015gaHdd9T9ThFFuX9HRqFe9) relayed Dinis in its session: "you need to use our 11 Labs narration, which I think is better than the one there". Brief: AgileCell__Education__Knee-VR dev docs/video/brief.md (5610b8f). Quoted: Clara V, eleven_v4, one take each: V1 ~380 words ~1,150 credits; V2 ~120 words ~360; V3 ~400 words ~1,200; total ~2,700 (~5,400 with second takes). Outside this lane and outside the 15,000 album limit: needs Dinis's yes here and signed-off scripts. Nothing generated.
