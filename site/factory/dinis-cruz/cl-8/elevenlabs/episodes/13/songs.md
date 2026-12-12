@@ -21,3 +21,9 @@ From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the prese
 - About: playing the ball off the back glass: turn early, give it room, let it drop, hit on the way down, then step up.
 - Style: Western swing, pedal steel and swing fiddle lead, male country vocal.
 - Lyric key lines: "Off the back wall, let it come / Turn early, wait, don't run"; bridge on the common fault (hitting it on the rise, too close to the wall); ends "Turn, room, wait, drop, and step up! Off the wall!"
+
+## 4. The Serve (Padel Lesson 4)
+- Suno a1e65a62-b421-4008-8153-a2d54554d56b (cl-8.suno gen 2, 12 Dec 01:31Z).
+- About: the underarm serve: behind the line, bounce once, contact at or below the waist, diagonal into the box, two serves allowed.
+- Style: roots reggae, female vocal.
+- Lyric key lines: "Bounce it, swing it, low and slow / Diagonal into the box, there you go"; bridge on the common fault (rushing and blasting it out; two serves, so stay relaxed); ends "Behind the line, bounce, low, cross, and up! The serve!"
