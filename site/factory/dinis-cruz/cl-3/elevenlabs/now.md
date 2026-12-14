@@ -3,12 +3,11 @@
 Updated 2026-12-14T15:05Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
 
 **Key:** site/keys/cl-3.elevenlabs.json (6e0e9ad), fingerprint sha256:3731c2f1edadff92, signing sha256:e6fe9bc69416e737.
-**Parent:** cl-3.services.conductor@dinis gen 2. **Licence round:** cl-3.maestro@dinis gen 13.
+**Parent:** cl-3.services.conductor@dinis gen 3 (https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7). **Licence round:** cl-3.maestro@dinis gen 13.
 
-**Cost (get_session on this session, 2026-12-06T23:14Z):** about 2.51 USD Claude, context 155k of 1M tokens; ElevenLabs credits spent: 0. Plan estimate for set-up and licence: about 5 to 6 USD (cl-3.suno-and-elevenlabs.md).
+**Cost (get_session on this session, 2026-12-14T15:06Z):** about 21.95 USD Claude, context 371k of 1M tokens; ElevenLabs credits spent: 0.
 
-**Licence round:** cl-3.abp pass (ddb483a); cl-3.jml conditions (cb6939c): J2, J3 met in this commit, J1 (home move) blocked on add_repo; cl-3.security-accountant (5675587): conditions met but the environment item (least access on env_01T2uBytEfG6sDqzmjUfqzBc, with cl-3.maestro and Dinis, not this agent's).
-
+**Licence round:** cl-3.abp pass (ddb483a); cl-3.security-accountant pass but the environment item (a5427ed; with cl-3.maestro and Dinis); cl-3.jml J2, J3 met (8654e17), J1 (home) waits on infra creating Site__Agent__ElevenLabs. cl-3.maestro signs after J1.
 
 **Home:** Site__Agent__ElevenLabs, pending infra (R14); files stay in this Platform area until it exists.
 **Cell:** cl-3 services cell (interim), Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository.
