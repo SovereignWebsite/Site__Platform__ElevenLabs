@@ -1,6 +1,6 @@
 # cl-3.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-11T00:30Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
+Updated 2026-12-14T15:05Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
 
 **Key:** site/keys/cl-3.elevenlabs.json (6e0e9ad), fingerprint sha256:3731c2f1edadff92, signing sha256:e6fe9bc69416e737.
 **Parent:** cl-3.services.conductor@dinis gen 2. **Licence round:** cl-3.maestro@dinis gen 13.
@@ -9,9 +9,11 @@ Updated 2026-12-11T00:30Z. State: 🟣 ▶️ set up; licence round pending. Ses
 
 **Licence round:** cl-3.abp pass (ddb483a); cl-3.jml conditions (cb6939c): J2, J3 met in this commit, J1 (home move) blocked on add_repo; cl-3.security-accountant (5675587): conditions met but the environment item (least access on env_01T2uBytEfG6sDqzmjUfqzBc, with cl-3.maestro and Dinis, not this agent's).
 
-**Cell repository (3rd):** the services cell repository Dinis wants ("yes, we need the site agents 11 Labs and the services cell", ~00:23 UTC 11 Dec); not yet created. Not Site__Agent__Studio.
 
-**Home:** Site__Agent__ElevenLabs, asked of infra (R14) by the conductor 11 Dec ~00:24 UTC; Site__Agent__Studio attach dropped (Dinis ~00:23 UTC 11 Dec: the studio repo is for the studio agent only). Files stay here until the home exists.
+**Home:** Site__Agent__ElevenLabs, pending infra (R14); files stay in this Platform area until it exists.
+**Cell:** cl-3 services cell (interim), Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository.
+**Workplace:** each job's delivery repository; emoji time-lapse: Site__Delivery__F-NNNN__Emoji-Timelapse, not yet created.
+(Dinis's brief "A home, a cell and a workplace", Site__Agent__Maestro f50692c. Vault read keys for work vaults only; cheapest mode first.)
 
 ## Work
 - Emoji time-lapse music: models and costs in music/models.md; client brief copied (client-brief.md); quote in quote.md (60 s track, 2 takes about 1,810 credits; all asked incl. cues about 3,340); internal draft brief, not sent (no briefs to counterparts until licensed).

@@ -105,7 +105,7 @@
     "successor_started_by": "cl-3.services.conductor@dinis gen 3, on Dinis's yes"
   },
   "started_at": "2026-12-06T23:05Z",
-  "updated_at": "2026-12-11T11:12Z",
+  "updated_at": "2026-12-14T15:05Z",
   "secrets_incidents": [],
   "licence": {
     "round": "opened by cl-3.maestro gen 13",
@@ -117,5 +117,13 @@
     "files": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.elevenlabs/",
     "state": "pending"
   },
-  "compact_hook": "tools/after-compact.sh at the repository root (kept by infra); checked 2026-12-11T11:10Z: finds this key and area. Carry to Site__Agent__ElevenLabs when infra creates it (ask infra; agents do not add root files)."
+  "compact_hook": "tools/after-compact.sh at the repository root (kept by infra); checked 2026-12-11T11:10Z: finds this key and area. Carry to Site__Agent__ElevenLabs when infra creates it (ask infra; agents do not add root files).",
+  "home_cell_workplace": {
+    "source": "Dinis's brief \"A home, a cell and a workplace\" (newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md; Site__Agent__Maestro CLAUDE.md f50692c), relayed by cl-3.services.conductor gen 3, 14 Dec ~15:01 UTC",
+    "home": "SovereignWebsite/Site__Agent__ElevenLabs (pending infra); until then this area in Site__Platform__ElevenLabs",
+    "cell": "cl-3 services cell (interim): SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository",
+    "workplace": "the delivery repository of each job when it has one; emoji time-lapse music: SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse, not yet created",
+    "vault_keys": "read keys for work vaults only",
+    "mode": "cheapest mode first"
+  }
 }
