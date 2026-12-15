@@ -27,3 +27,8 @@ From cl-8.suno's hand-offs. Lyrics are cl-8.suno's; used only to write the prese
 - About: the underarm serve: behind the line, bounce once, contact at or below the waist, diagonal into the box, two serves allowed.
 - Style: roots reggae, female vocal.
 - Lyric key lines: "Bounce it, swing it, low and slow / Diagonal into the box, there you go"; bridge on the common fault (rushing and blasting it out; two serves, so stay relaxed); ends "Behind the line, bounce, low, cross, and up! The serve!"
+
+## 5. The Volley (Padel Lesson 5)
+- Suno c1537f9a-e0e8-4a1f-ae54-5d5a024118ba (cl-8.suno gen 2, 15 Dec 14:39Z), public.
+- About: the volley: racket up, split step, short punch, no backswing, firm wrist, to their feet or the middle.
+- Style: samba-jazz, nylon guitar and flute, male vocal.
