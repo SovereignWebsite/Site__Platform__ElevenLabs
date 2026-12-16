@@ -82,3 +82,6 @@ cl-8.knee-vr.conductor (session_015gaHdd9T9ThFFuX9HRqFe9) relayed Dinis in its s
 
 ## Episodes 13 to 15 ready to make (16 Dec 01:52Z)
 cl-8.soundcloud gen 2: all fifteen songs public on SoundCloud (Site__Platform__SoundCloud e419300); relayed Dinis in its session, 16 Dec: "can you work with 11 Labs to create the new albums? ... Which each has a group of 5." Link drafts: episodes/13, 14, 15 (quotes about 700, 800, 700 credits). Waiting for Dinis's yes in this session (the 15,000 grant ran to the 14 Dec reset). Episode 16 has 1 of 5.
+
+## Spend: episodes 13 to 15 links (logged before the calls, 2026-12-16)
+Dinis, here: "yes, make all three" (quote about 2,200 credits: 13 ~700, 14 ~800, 15 ~700). Eighteen lines, Clara V, eleven_v4, one take each, no retries.
