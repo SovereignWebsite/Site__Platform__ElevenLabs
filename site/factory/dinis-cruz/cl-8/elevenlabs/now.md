@@ -1,6 +1,6 @@
 # cl-8.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-11T01:52Z. State: 🟢 ⏳ episodes 11 and 12 published; episode 13 (padel) has 2 of 5 songs. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
+Updated 2026-12-16T15:47Z. State: 🟢 ⏳ episodes 11 to 15 published; episode 16 has 4 of 5 songs. Session: https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB.
 
 **Key:** site/keys/cl-8.elevenlabs.json (e8f5a72), fingerprint sha256:905360eddbe9c1f9, signing sha256:c274f32a00694393.
 
@@ -90,3 +90,9 @@ Mixed (recipe.md, songs from public SoundCloud streams, 0 credits), committed in
 - Episode 13: 933.6 s, 22,405,869 bytes, sha256 ee4a67c2a63e680eb5886695a82a786f19ca15e9c00b0dbece08c0638d1395c9, -16.2 LUFS.
 - Episode 14: 925.8 s, 22,220,397 bytes, sha256 ecf402b13ff49bebb3a1032097576c16c3e92740036c8c94baeaab68292a27a4, -16.2 LUFS.
 - Episode 15: 1,079.2 s, 25,901,613 bytes, sha256 9e798a082db21845e5fe1abb68a1075dd6444b2a193243669e7e0e94ebeed11b, -16.2 LUFS.
+
+## Published (16 Dec 15:47Z, cl-8.soundcloud gen 2, sha256 matched)
+- Episode 13: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-13 (2458071168)
+- Episode 14: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-14 (2458071186)
+- Episode 15: https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-15 (2458071201)
+Public, CC BY, in the album (15 episodes). Transfer files removed.
