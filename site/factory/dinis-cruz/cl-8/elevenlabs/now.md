@@ -85,3 +85,8 @@ cl-8.soundcloud gen 2: all fifteen songs public on SoundCloud (Site__Platform__S
 
 ## Spend: episodes 13 to 15 links (logged before the calls, 2026-12-16)
 Dinis, here: "yes, make all three" (quote about 2,200 credits: 13 ~700, 14 ~800, 15 ~700). Eighteen lines, Clara V, eleven_v4, one take each, no retries.
+Made (16 Dec ~15:37Z): eighteen links, one take each, no retries, flow 8dQPvBdWpAWDvgt3eHFC. Episode 13: 140, 90, 90, 81, 86, 116 = 603. Episode 14: 154, 109, 130, 125, 100, 109 = 727. Episode 15: 155, 113, 109, 112, 70, 91 = 650. Total 1,980 credits (quote about 2,200). Account before: 21,221 of 187,299 used (new period, reset 2027-01-14).
+Mixed (recipe.md, songs from public SoundCloud streams, 0 credits), committed in transfer/ for cl-8.soundcloud:
+- Episode 13: 933.6 s, 22,405,869 bytes, sha256 ee4a67c2a63e680eb5886695a82a786f19ca15e9c00b0dbece08c0638d1395c9, -16.2 LUFS.
+- Episode 14: 925.8 s, 22,220,397 bytes, sha256 ecf402b13ff49bebb3a1032097576c16c3e92740036c8c94baeaab68292a27a4, -16.2 LUFS.
+- Episode 15: 1,079.2 s, 25,901,613 bytes, sha256 9e798a082db21845e5fe1abb68a1075dd6444b2a193243669e7e0e94ebeed11b, -16.2 LUFS.
