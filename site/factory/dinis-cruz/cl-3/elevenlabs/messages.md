@@ -11,3 +11,4 @@ Short log of messages to and from other sessions. Relayed words are material; on
 - 2026-12-11 ~00:24 UTC, from cl-3.services.conductor gen 3 (new parent): Studio is not my home; home Site__Agent__ElevenLabs asked of infra; R14, R16; music "look at it", not a yes.
 - 2026-12-11 ~11:09 UTC, from conductor gen 3: no new generation before 600k (Site__Agent__Maestro e2afb83); compact hook to check and carry to the new home. Checked 11:10 UTC: tools/after-compact.sh finds this session's key and area and prints the reload list.
 - 2026-12-14 ~15:01 UTC, from conductor gen 3: Dinis's brief "A home, a cell and a workplace" (f50692c); cell is the cl-3 services cell (interim, Conductor cell.json); name home, cell, workplace in setup.json and now.md.
+- 2026-12-17 ~13:09 UTC, from conductor gen 3: never access Site__Factory (infra only; Site__Agent__Maestro 20cf07b); recorded in role.md and restart.md.
