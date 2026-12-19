@@ -24,7 +24,7 @@
     "repo": "SovereignWebsite/Site__Agent__ElevenLabs",
     "branch": "dev",
     "area": "to be set when it exists",
-    "status": "asked of infra (R14, via cl-3.maestro gen 13) by cl-3.services.conductor gen 3, 11 Dec ~00:24 UTC; does not exist yet",
+    "status": "exists (made on the 7 Dec request, HEAD 47aa7f4, per factory.c via cl-3.conductor, relayed 19 Dec ~13:08 UTC); not attached: attaching needs Dinis's yes in this session",
     "basis": "Dinis in cl-3.services.conductor gen 3's session ~00:23 UTC 11 Dec: \"The site agent should only be attached to an agent of that type ... It should only be attached to the studio agent\" and \"yes, we need the site agents 11 Labs and the services cell. Correct.\" Site__Agent__Studio is not this agent's home; that attach is dropped.",
     "interim": "files stay in Site__Platform__ElevenLabs site/factory/dinis-cruz/cl-3/elevenlabs/ until the home exists"
   },
@@ -77,9 +77,9 @@
   },
   "blockers": [
     {
-      "what": "home repository Site__Agent__ElevenLabs does not exist yet",
-      "who": "infra (R14), asked via cl-3.maestro gen 13",
-      "since": "2026-12-11T00:24Z"
+      "what": "attach SovereignWebsite/Site__Agent__ElevenLabs (home) to move this area there",
+      "who": "Dinis's yes in this session",
+      "since": "2026-12-19T13:08Z"
     }
   ],
   "credentials_used": {
@@ -105,7 +105,7 @@
     "successor_started_by": "cl-3.services.conductor@dinis gen 3, on Dinis's yes"
   },
   "started_at": "2026-12-06T23:05Z",
-  "updated_at": "2026-12-14T15:05Z",
+  "updated_at": "2026-12-19T13:12Z",
   "secrets_incidents": [],
   "licence": {
     "round": "opened by cl-3.maestro gen 13",
@@ -120,8 +120,8 @@
   "compact_hook": "tools/after-compact.sh at the repository root (kept by infra); checked 2026-12-11T11:10Z: finds this key and area. Carry to Site__Agent__ElevenLabs when infra creates it (ask infra; agents do not add root files).",
   "home_cell_workplace": {
     "source": "Dinis's brief \"A home, a cell and a workplace\" (newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md; Site__Agent__Maestro CLAUDE.md f50692c), relayed by cl-3.services.conductor gen 3, 14 Dec ~15:01 UTC",
-    "home": "SovereignWebsite/Site__Agent__ElevenLabs (pending infra); until then this area in Site__Platform__ElevenLabs",
-    "cell": "cl-3 services cell (interim): SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository",
+    "home": "SovereignWebsite/Site__Agent__ElevenLabs (exists; not attached yet); until the move, this area in Site__Platform__ElevenLabs",
+    "cell": "cl-3 services cell (interim, Site__Agent__Conductor cl-3/services/cell.json); AgileCell__Video__Services once Dinis merges it",
     "workplace": "the delivery repository of each job when it has one; emoji time-lapse music: SovereignWeb-Site/Site__Delivery__F-NNNN__Emoji-Timelapse, not yet created",
     "vault_keys": "read keys for work vaults only",
     "mode": "cheapest mode first"

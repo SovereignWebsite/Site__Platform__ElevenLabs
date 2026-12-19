@@ -1,6 +1,6 @@
 # cl-3.elevenlabs@dinis, gen 1: now
 
-Updated 2026-12-14T15:05Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
+Updated 2026-12-19T13:12Z. State: 🟣 ▶️ set up; licence round pending. Session: https://claude.ai/code/session_01Kw9UwEr2oibpuUBzFHJJye.
 
 **Key:** site/keys/cl-3.elevenlabs.json (6e0e9ad), fingerprint sha256:3731c2f1edadff92, signing sha256:e6fe9bc69416e737.
 **Parent:** cl-3.services.conductor@dinis gen 3 (https://claude.ai/code/session_01Kw9UwDEg1prR1m5BgCLfh7). **Licence round:** cl-3.maestro@dinis gen 13.
@@ -9,8 +9,8 @@ Updated 2026-12-14T15:05Z. State: 🟣 ▶️ set up; licence round pending. Ses
 
 **Licence round:** cl-3.abp pass (ddb483a); cl-3.security-accountant pass but the environment item (a5427ed; with cl-3.maestro and Dinis); cl-3.jml J2, J3 met (8654e17), J1 (home) waits on infra creating Site__Agent__ElevenLabs. cl-3.maestro signs after J1.
 
-**Home:** Site__Agent__ElevenLabs, pending infra (R14); files stay in this Platform area until it exists.
-**Cell:** cl-3 services cell (interim), Site__Agent__Conductor site/factory/dinis-cruz/cl-3/services/cell.json, until infra creates the services cell repository.
+**Home:** Site__Agent__ElevenLabs exists (HEAD 47aa7f4, relayed 19 Dec); attaching it needs Dinis's yes here, then the area moves there.
+**Cell:** cl-3 services cell (interim); AgileCell__Video__Services once Dinis merges it.
 **Workplace:** each job's delivery repository; emoji time-lapse: Site__Delivery__F-NNNN__Emoji-Timelapse, not yet created.
 (Dinis's brief "A home, a cell and a workplace", Site__Agent__Maestro f50692c. Vault read keys for work vaults only; cheapest mode first.)
 
